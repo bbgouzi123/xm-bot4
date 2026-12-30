@@ -5,12 +5,13 @@
 # xm-bot4
 ### 全渠道 AI 私域数字员工 · 把私域变成 24h 成交团队
 
-[![Official Website](https://img.shields.io/badge/%E5%AE%98%E7%BD%91%E5%85%A8%E6%99%AF%E4%BA%A4%E4%BA%92%E4%B8%8E%E4%B8%8B%E8%BD%BD%E4%B8%AD%E5%BF%83-xmcore.top%2Fxm--bot4%2Fportal-07c160?style=for-the-badge)](https://xmcore.top/xm-bot4/portal?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4)
-[![Free Enterprise Search](https://img.shields.io/badge/%E5%85%8D%E7%99%BB%E5%BD%95%E5%85%8D%E8%B4%B9%E6%9F%A5%E4%BC%81-8000%E4%B8%87%2B%E5%9C%A8%E8%90%A5%E4%BC%81%E4%B8%9A-2f7ef6?style=for-the-badge)](https://xmcore.top/xm-mashangchaqi/?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4)
+[![Official Website](https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E9%97%A8%E6%88%B7-%E5%85%A8%E6%99%AF%E4%BA%A4%E4%BA%92%E4%BD%93%E9%AA%8C-07c160?style=for-the-badge)](https://xmcore.top/xm-bot4/portal?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4)
+[![Download Center](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%E4%B8%AD%E5%BF%83-%E5%BA%94%E7%94%A8%E5%95%86%E5%BA%97%E5%AE%89%E8%A3%85-2f7ef6?style=for-the-badge)](https://xmcore.top/xm-store/app/xm-bot4?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4)
+[![Free Enterprise Search](https://img.shields.io/badge/%E5%85%8D%E7%99%BB%E5%BD%95%E5%85%8D%E8%B4%B9%E6%9F%A5%E4%BC%81-8000%E4%B8%87%2B%E5%9C%A8%E8%90%A5%E4%BC%81%E4%B8%9A-5465cf?style=for-the-badge)](https://xmcore.top/xm-mashangchaqi/?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4)
 
 <br/>
 
-[![Version](https://img.shields.io/badge/Release-v4.164.0-07c160?style=flat-square)](https://xmcore.top/xm-bot4/portal?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4)
+[![Version](https://img.shields.io/badge/Release-v4.164.0-07c160?style=flat-square)](https://xmcore.top/xm-store/app/xm-bot4?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4)
 [![Engine](https://img.shields.io/badge/Architecture-Pure%20Rust%20%7C%20Tauri%202.x-ea580c?style=flat-square)](https://xmcore.top/xm-bot4/portal?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4)
 [![Platform](https://img.shields.io/badge/Platform-Win%20UIA%20%7C%20macOS%20AX-0078d4?style=flat-square)](https://xmcore.top/xm-bot4/portal?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4)
 [![Channels](https://img.shields.io/badge/Channels-WeChat%20%7C%20WeCom%20%7C%20QQ%20%7C%20WhatsApp-07c160?style=flat-square)](https://xmcore.top/xm-bot4/portal?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4)
@@ -126,7 +127,7 @@
 
 ### 🌐 开启全渠道 AI 私域自动化新时代
 
-[**👉 点击前往官方门户（xmcore.top/xm-bot4/portal）免费在线体验 ➔**](https://xmcore.top/xm-bot4/portal?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4)
+[**🌐 前往官方门户免费在线体验 ➔**](https://xmcore.top/xm-bot4/portal?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4)　|　[**📥 前往应用商店下载中心安装 ➔**](https://xmcore.top/xm-store/app/xm-bot4?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4)
 
 </div>
 
@@ -181,7 +182,7 @@
 <img src="./assets/logo.svg" width="48" alt="xm-bot4" />
 
 **xm-bot4 · 全渠道 AI 私域数字员工与纯 Rust 原生自动化引擎**  
-[🌐 官方门户](https://xmcore.top/xm-bot4/portal?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4) · [🔍 免费查企体验](https://xmcore.top/xm-mashangchaqi/?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4) · [📥 下载中心](https://xmcore.top/xm-bot4/portal?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4)
+[🌐 官方门户](https://xmcore.top/xm-bot4/portal?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4) · [🔍 免费查企体验](https://xmcore.top/xm-mashangchaqi/?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4) · [📥 下载中心](https://xmcore.top/xm-store/app/xm-bot4?utm_source=github&utm_medium=readme&utm_campaign=xm-bot4)
 
 <sub>生态自研开源：
 <a href="https://github.com/xmcore/xm-qore">@xmcore/qore</a> ·
